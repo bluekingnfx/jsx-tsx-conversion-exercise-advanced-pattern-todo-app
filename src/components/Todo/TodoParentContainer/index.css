@@ -1,0 +1,9 @@
+.todo_main_content_container {
+  width: 100%;
+  height: max-content;
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column nowrap;
+}

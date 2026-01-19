@@ -1,0 +1,106 @@
+.todo_interaction_area_parent_container {
+    width: 100%;
+    min-width: 300px;
+    height: 500px;
+    display: flex;
+    flex-flow: column nowrap;
+    margin-top: 10px;
+    align-items: center;
+}
+
+.todo_interaction_area_container {
+    width: 40%;
+    height: 360px;
+    overflow: auto;
+    padding: 0px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid #dddddd;
+}
+
+.todo_summary_container {
+    width: 40%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #dddddd;
+    font-size: 20px;
+    font-weight: 600;
+    color: #4a4a4a;
+    border-radius: 12px;
+}
+
+
+.EachTodo {
+    width: 90%;
+    position: relative;
+    min-height: 30px;
+    border-radius: 8px;
+    padding: 20px;
+    transition: transform 0.3s linear;
+    font-size: 18px;
+    color: #6d6c6c;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    font-weight: 500;
+    box-sizing: border-box;
+    cursor: pointer;
+    margin: 0 auto;
+    margin-top: 15px;
+    list-style: none;
+}
+
+.EachTodo.FirstTodo {
+    margin-top: 40px;
+}
+
+.remove_todo_button {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+.EachTodo.completed {
+    text-decoration: line-through;
+    color: #bebcbc;
+}
+
+.todo_summary_container.completed {
+    background-color: #c5fabe;
+    border: 0;
+}
+
+.EachTodo:hover {
+    transform: scale(1.01);
+}
+
+
+.todo_interaction_area_container::-webkit-scrollbar {
+    width: 10px;
+}
+
+.todo_interaction_area_container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.todo_interaction_area_container::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 5px;
+}
+
+@media Screen and (max-width:830px) {
+    .todo_interaction_area_container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .todo_summary_container {
+        width: 90%;
+    }
+}

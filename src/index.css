@@ -1,0 +1,20 @@
+:root {
+  font-family: Tahoma, Generva, Segoe UI, Veranda, sans-serif;
+  box-sizing: border-box;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: #fff;
+  color: #4c4c4c;
+  margin: 0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0px;
+  width: 100vw;
+  height: max-content;
+  overflow-x: hidden;
+}
